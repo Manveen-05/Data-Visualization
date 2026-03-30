@@ -1,0 +1,8 @@
+[
+  {"name":"Alice Johnson","rating":4.5,"feedback":"Great service and friendly staff.","age":28},
+  {"name":"Mark Thompson","rating":3.8,"feedback":"Good experience but delivery was slow.","age":34},
+  {"name":"Sofia Martinez","rating":"five","feedback":"Excellent quality, highly recommended!","age":22},
+  {"name":"Daniel Lee","rating":"four","feedback":"Product met expectations.","age":41},
+  {"name":"Priya Singh","rating":4.7,"feedback":"Very satisfied with the support team.","age":30},
+  {"name":"James Walker","rating":3.5,"feedback":"Average experience, could be improved.","age":27}
+]
